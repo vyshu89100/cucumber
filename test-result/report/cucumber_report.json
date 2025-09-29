@@ -1,0 +1,141 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "orange-hrm-login-fucntionality;login-with-valid-and-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 9,
+        "name": "Login with valid and invalid credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "I am on the orange hrm login page",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:16"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5011006999,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\2430115\\OneDrive - Cognizant\\Desktop\\multiplehtml\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:608:17)\n    at processTimers (node:internal/timers:543:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "I login with username as \"Admin\" password as \"admin123\"",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:20"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the login button",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:25"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I route to the orange hrm home page",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:29"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "orange-hrm-login-fucntionality;login-with-valid-and-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 10,
+        "name": "Login with valid and invalid credentials",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 3,
+            "name": "I am on the orange hrm login page",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:16"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1874989799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "I login with username as \"Admin123\" password as \"admin123\"",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:20"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5002582099,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\2430115\\OneDrive - Cognizant\\Desktop\\multiplehtml\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:608:17)\n    at processTimers (node:internal/timers:543:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 5,
+            "name": "I click on the login button",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:25"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "I route to the orange hrm home page",
+            "match": {
+              "location": "file:\\C:\\Users\\2430115\\OneDrive%20-%20Cognizant\\Desktop\\multiplehtml\\src\\test\\steps\\orangeHrmLoginSteps.ts:29"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "orange-hrm-login-fucntionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Orange HRM login fucntionality",
+    "tags": [],
+    "uri": "src\\test\\features\\orangeHrmLogin.feature"
+  }
+]
